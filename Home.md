@@ -1,0 +1,1 @@
+[WS2812B DOCUMENTATION](https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf)
